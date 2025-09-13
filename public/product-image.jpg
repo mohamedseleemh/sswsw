@@ -1,0 +1,81 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bottleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="capGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#D97706;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B45309;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="labelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#F3F4F6;stop-opacity:0.9" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FDF2F8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FEFCE8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0FDF4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#backgroundGradient)"/>
+  
+  <!-- Shadow -->
+  <ellipse cx="300" cy="550" rx="120" ry="30" fill="#000000" opacity="0.1"/>
+  
+  <!-- Bottle Body -->
+  <rect x="220" y="200" width="160" height="320" rx="20" ry="20" fill="url(#bottleGradient)" stroke="#047857" stroke-width="2"/>
+  
+  <!-- Bottle Neck -->
+  <rect x="260" y="150" width="80" height="60" rx="10" ry="10" fill="url(#bottleGradient)" stroke="#047857" stroke-width="2"/>
+  
+  <!-- Cap -->
+  <rect x="250" y="120" width="100" height="40" rx="15" ry="15" fill="url(#capGradient)" stroke="#B45309" stroke-width="2"/>
+  
+  <!-- Dropper -->
+  <rect x="295" y="100" width="10" height="30" rx="5" ry="5" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  <circle cx="300" cy="95" r="8" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+  
+  <!-- Label -->
+  <rect x="240" y="250" width="120" height="180" rx="10" ry="10" fill="url(#labelGradient)" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <!-- Arabic Text on Label -->
+  <text x="300" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#D97706">كيكة</text>
+  <text x="300" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#059669">By Sendreen</text>
+  
+  <!-- Arabic subtitle -->
+  <text x="300" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#374151">لسيروم مميز لإثراء البشرة</text>
+  
+  <!-- +Vit E -->
+  <text x="300" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1F2937">+Vit E</text>
+  
+  <!-- Arabic description -->
+  <text x="300" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#6B7280">لتغذية البشرة من الشيخوخة المبكرة</text>
+  
+  <!-- Decorative elements -->
+  <circle cx="260" cy="320" r="3" fill="#10B981" opacity="0.6"/>
+  <circle cx="340" cy="320" r="3" fill="#10B981" opacity="0.6"/>
+  <circle cx="280" cy="350" r="2" fill="#F59E0B" opacity="0.6"/>
+  <circle cx="320" cy="350" r="2" fill="#F59E0B" opacity="0.6"/>
+  
+  <!-- Shine effect -->
+  <rect x="240" y="200" width="20" height="200" rx="10" ry="10" fill="#FFFFFF" opacity="0.3"/>
+  
+  <!-- Floating particles -->
+  <circle cx="150" cy="150" r="4" fill="#10B981" opacity="0.4">
+    <animate attributeName="cy" values="150;130;150" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="200" r="3" fill="#F59E0B" opacity="0.4">
+    <animate attributeName="cy" values="200;180;200" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="100" cy="300" r="2" fill="#EC4899" opacity="0.4">
+    <animate attributeName="cy" values="300;280;300" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="350" r="3" fill="#8B5CF6" opacity="0.4">
+    <animate attributeName="cy" values="350;330;350" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
